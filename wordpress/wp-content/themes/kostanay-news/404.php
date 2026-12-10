@@ -1,0 +1,1 @@
+<?php get_header(); ?><div class="wrap layout"><main class="article"><h1>Страница не найдена</h1><p>Попробуйте поиск или вернитесь на главную.</p><?php get_search_form(); ?><p><a href="<?php echo esc_url(home_url('/')); ?>">Главная</a></p></main><?php get_sidebar(); ?></div><?php get_footer(); ?>

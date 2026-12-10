@@ -1,0 +1,18 @@
+﻿Проверка комплекта Qostanay News
+Авторы: Тамирлан и Айбек
+Исходный ZIP: проверка CRC всех файлов пройдена.
+WordPress: 7.2. Активная тема: kostanay-news.
+База: 25 таблиц, 10 опубликованных новостей, 5 тематических рубрик, форма №29, 2 тестовые заявки.
+Плагины в active_plugins: Forminator и Yoast SEO.
+wp-config.php отсутствует; старый хеш пароля администратора и сохранённая сессия исключены из копии SQL. Исходный архив и сайт не изменены.
+Синтаксис PHP темы:
+404.php — OK
+footer.php — OK
+functions.php — OK
+header.php — OK
+index.php — OK
+page.php — OK
+sidebar.php — OK
+single.php — OK
+reset-admin.php — OK
+Повторное развёртывание и запуск скрипта на новой базе не проверены.

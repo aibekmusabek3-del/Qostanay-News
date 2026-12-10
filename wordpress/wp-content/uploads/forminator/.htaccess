@@ -1,0 +1,26 @@
+
+# BEGIN Forminator
+# Директивы (строки) между `BEGIN Forminator` и `END Forminator`
+# созданы автоматически и подлежат изменению только через фильтры WordPress.
+# Сделанные вручную изменения между этими маркерами будут перезаписаны.
+# Disable parsing of PHP for some server configurations.
+<Files *>
+  SetHandler none
+  SetHandler default-handler
+  Options -ExecCGI
+  Options -Indexes
+  RemoveHandler .cgi .php .php3 .php4 .php5 .phtml .pl .py .pyc .pyo
+</Files>
+<IfModule mod_php5.c>
+  php_flag engine off
+</IfModule>
+<IfModule headers_module>
+  Header set X-Robots-Tag "noindex"
+  Header set X-Content-Type-Options "nosniff"
+</IfModule>
+<IfModule mime_module>
+  <FilesMatch "(?i)\.rtx$">
+    ForceType text/plain
+  </FilesMatch>
+</IfModule>
+# END Forminator
